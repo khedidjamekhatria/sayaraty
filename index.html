@@ -1,58 +1,59 @@
 ﻿<!DOCTYPE html>
-
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="ar" xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>سيارتي</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />    <link rel="stylesheet" href="styles.css" />
     <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
 </head>
 <body>
-    <!--header start-->
-    <header>
-        <nav id="navbar">
-            <div class="brand">
-                <img src="images/logo.png" alt="logo" />
-                <p>سيارتي</p>
-            </div>
+    <!-- Header Start -->
+    <nav id="navbar">
+        <div class="brand">
+            <img src="images/logo.png" alt="logo" loading="lazy" />
+            <p>سيارتي</p>
+        </div>s
+        <!-- Toggle Button for Mobile -->
+        <button class="menu-toggle" id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-            <!-- Toggle Button for Mobile -->
-            <button class="menu-toggle" id="menu-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+        <!-- Navigation Links -->
+        <ul id="menu">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">معلومات عنا</a></li>
+            <li><a href="#cars">أسطول السيارات</a></li>
+            <li><a href="#offers">عروضنا</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#testimonials">آراء العملاء</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+        <a href="#" class="btn btn-primary">احجز الآن</a>
 
-            <!-- Navigation Links -->
-            <ul id="menu">
-                <li><a href="#home">الرئيسية</a></li>
-                <li><a href="#about">معلومات عنا</a></li>
-                <li><a href="#cars">أسطول السيارات</a></li>
-                <li><a href="#offers">عروضنا</a></li>
-                <li><a href="#services">خدماتنا</a></li>
-                <li><a href="#testimonials">آراء العملاء</a></li>
-                <li><a href="#contact">تواصل معنا</a></li>
-                <li><a href="#" class="btn btn-primary">احجز الآن</a></li>
-            </ul>
-        </nav>
-    </header>
+    </nav>
+    <!-- Header End -->
+
     <main>
-        <!--hero start-->
+        <!-- Hero Start -->
         <section id="hero">
             <div class="heading">
                 <small>أفضل خيار لرحلاتك</small>
                 <div>
                     <h1>استأجر سيارتك الحمراء اليوم وانطلق بثقة</h1>
-                    <img src="images/key-img.png" alt="key logo" />
+                    <img src="images/key-img.png" alt="key logo" loading="lazy" />
                 </div>
             </div>
-            <img src="images/hero-img.png" alt="hero img" />
+            <picture>
+                <source srcset="images/hero-img.png" type="image/webp">
+                <img src="images/hero-img.png" alt="hero img" loading="lazy" />
+            </picture>
             <p>نوفر لك أسطولاً متنوعاً من السيارات الفخمة والعملية بأسعار تنافسية. أينما كانت وجهتك، نحن هنا لنجعل رحلتك أكثر راحة وأماناً.</p>
         </section>
-        <!--hero end-->
-        <!--about start-->
+        <!-- Hero End -->
+        <!-- About Start -->
         <section id="about">
             <div class="container">
                 <div class="row">
@@ -61,19 +62,25 @@
                             <small>من نحن</small>
                             <div>
                                 <h2>رحلتك تبدأ معنا</h2>
-                                <img src="images/road-img.png" alt="road logo" />
+                                <img src="images/road-img.png" alt="road logo" loading="lazy" />
                             </div>
                         </div>
                         <p>نحن في سيارتي نضع راحتك وأمانك في المقدمة، ونوفر لك مجموعة واسعة من السيارات الحديثة والفخمة بأسعار تنافسية. هدفنا أن نجعل تجربة الكراء سهلة، سريعة وممتعة أينما كانت وجهتك.</p>
                         <ul class="about-items">
-                            <li><i class="fa-solid fa-car-side"></i>  أسطول متنوع </li>
-                            <li><i class="fa-solid fa-screwdriver-wrench"></i>  خدمات موثوقة </li>
-                            <li><i class="fa-solid fa-clock"></i>  حجز سريع وسهل</li>
+                            <li><i class="fa-solid fa-car-side"></i> أسطول متنوع</li>
+                            <li><i class="fa-solid fa-screwdriver-wrench"></i> خدمات موثوقة</li>
+                            <li><i class="fa-solid fa-clock"></i> حجز سريع وسهل</li>
                         </ul>
                     </div>
                     <div class="col2">
-                        <img src="images/about1.png" alt="about red 01 " />
-                        <img src="images/about2.png" alt="about red 01" />
+                        <picture>
+                            <source srcset="images/about1.png" type="image/webp">
+                            <img src="images/about1.png" alt="about red 01" loading="lazy" />
+                        </picture>
+                        <picture>
+                            <source srcset="images/about2.png" type="image/webp">
+                            <img src="images/about2.png" alt="about red 02" loading="lazy" />
+                        </picture>
                     </div>
                 </div>
                 <div class="statics">
@@ -91,26 +98,28 @@
                     </div>
                     <div>
                         <span>+20</span>
-                        <p> نقطة استلام وتسليم </p>
+                        <p>نقطة استلام وتسليم</p>
                     </div>
                 </div>
-
             </div>
         </section>
-        <!--about end-->
-        <!--cars start-->
+        <!-- About End -->
+        <!-- Cars Start -->
         <section id="cars">
             <div class="container">
                 <div class="heading">
                     <small>اختر سيارتك المثالية</small>
                     <div>
                         <h2>أسطولنا في خدمتك</h2>
-                        <img src="images/cars-img.png" alt="road logo" />
+                        <img src="images/cars-img.png" alt="cars logo" loading="lazy" />
                     </div>
                 </div>
                 <div class="row">
                     <div class="col">
-                        <img src="images/car1.jpg" alt="car1" />
+                        <picture>
+                            <source srcset="images/car1.jpg" type="image/webp">
+                            <img src="images/car1.jpg" alt="car1" loading="lazy" />
+                        </picture>
                         <h4>تويوتا كورولا</h4>
                         <h5>اقتصادية</h5>
                         <ul class="car-details">
@@ -120,13 +129,16 @@
                             <li>صيانة سهلة</li>
                         </ul>
                         <div>
-                            <p class="primary-text"> 4,000 دج / يوم</p>
+                            <p class="primary-text">4,000 دج / يوم</p>
                             <p>الحالة: متوفرة</p>
                         </div>
                         <a href="#" class="btn">احجز الآن</a>
                     </div>
                     <div class="col">
-                        <img src="images/car2.jpg" alt="car2" />
+                        <picture>
+                            <source srcset="images/car2.jpg" type="image/webp">
+                            <img src="images/car2.jpg" alt="car2" loading="lazy" />
+                        </picture>
                         <h4>كيا سبورتاج</h4>
                         <h5>SUV</h5>
                         <ul class="car-details">
@@ -136,13 +148,16 @@
                             <li>مناسبة للعائلات</li>
                         </ul>
                         <div>
-                            <p class="primary-text"> 6,500 دج / يوم</p>
+                            <p class="primary-text">6,500 دج / يوم</p>
                             <p>الحالة: متوفرة</p>
                         </div>
                         <a href="#" class="btn">احجز الآن</a>
                     </div>
                     <div class="col">
-                        <img src="images/car3.jpg" alt="car3" />
+                        <picture>
+                            <source srcset="images/car3.jpg" type="image/webp">
+                            <img src="images/car3.jpg" alt="car3" loading="lazy" />
+                        </picture>
                         <h4>مرسيدس C200</h4>
                         <h5>فاخرة</h5>
                         <ul class="car-details">
@@ -152,13 +167,16 @@
                             <li>مساعد ذكي</li>
                         </ul>
                         <div>
-                            <p class="primary-text"> 12,000 دج / يوم</p>
+                            <p class="primary-text">12,000 دج / يوم</p>
                             <p>الحالة: متوفرة</p>
                         </div>
                         <a href="#" class="btn">احجز الآن</a>
                     </div>
                     <div class="col">
-                        <img src="images/car4.jpg" alt="car4" />
+                        <picture>
+                            <source srcset="images/car4.jpg" type="image/webp">
+                            <img src="images/car4.jpg" alt="car4" loading="lazy" />
+                        </picture>
                         <h4>هيونداي توسان</h4>
                         <h5>فاخرة</h5>
                         <ul class="car-details">
@@ -168,13 +186,16 @@
                             <li>صندوق كبير</li>
                         </ul>
                         <div>
-                            <p class="primary-text"> 12,000 دج / يوم</p>
+                            <p class="primary-text">12,000 دج / يوم</p>
                             <p>الحالة: متوفرة</p>
                         </div>
                         <a href="#" class="btn">احجز الآن</a>
                     </div>
                     <div class="col">
-                        <img src="images/car5.jpg" alt="car5" />
+                        <picture>
+                            <source srcset="images/car5.jpg" type="image/webp">
+                            <img src="images/car5.jpg" alt="car5" loading="lazy" />
+                        </picture>
                         <h4>بيجو 208</h4>
                         <h5>مدينة</h5>
                         <ul class="car-details">
@@ -190,7 +211,10 @@
                         <a href="#" class="btn">احجز الآن</a>
                     </div>
                     <div class="col">
-                        <img src="images/car6.png" alt="car6" />
+                        <picture>
+                            <source srcset="images/car6.png" type="image/webp">
+                            <img src="images/car6.png" alt="car6" loading="lazy" />
+                        </picture>
                         <h4>أودي A6</h4>
                         <h5>فاخرة</h5>
                         <ul class="car-details">
@@ -208,35 +232,44 @@
                 </div>
             </div>
         </section>
-        <!--cars end-->
-        <!--offers start-->
+        <!-- Cars End -->
+        <!-- Offers Start -->
         <section id="offers">
             <div class="container">
                 <div class="heading">
                     <small>اختر سيارتك المثالية</small>
                     <div>
                         <h2>أسطولنا في خدمتك</h2>
-                        <img src="images/offers-img.png" alt="offers logo" />
+                        <img src="images/offers-img.png" alt="offers logo" loading="lazy" />
                     </div>
                 </div>
                 <div class="row">
                     <i class="fa-solid fa-chevron-right"></i>
                     <div class="col">
-                        <img src="images/offer1.png" alt="offer 1" />
+                        <picture>
+                            <source srcset="images/offer1.png" type="image/webp">
+                            <img src="images/offer1.png" alt="offer 1" loading="lazy" />
+                        </picture>
                         <h4>هيونداي إلنترا – اقتصادية</h4>
                         <p><del>7,500 دج</del> <span class="primary-text">6,000 دج</span></p>
                         <p>التوصيل مجاني داخل العاصمة</p>
                         <a href="#" class="btn btn-primary">احجز الآن</a>
                     </div>
                     <div class="col">
-                        <img src="images/offer2.png" alt="offer 2" />
+                        <picture>
+                            <source srcset="images/offer2.png" type="image/webp">
+                            <img src="images/offer2.png" alt="offer 2" loading="lazy" />
+                        </picture>
                         <h4>كيا سبورتاج – SUV</h4>
                         <p><del>5,500 دج</del> <span class="primary-text">4,000 دج</span></p>
                         <p>احجز 5 أيام وخذ يوم مجاني</p>
                         <a href="#" class="btn btn-primary">احجز الآن</a>
                     </div>
                     <div class="col">
-                        <img src="images/offer3.png" alt="offer 3" />
+                        <picture>
+                            <source srcset="images/offer3.png" type="image/webp">
+                            <img src="images/offer3.png" alt="offer 3" loading="lazy" />
+                        </picture>
                         <h4>أودي A6 – فاخرة</h4>
                         <p><del>16,000 دج</del> <span class="primary-text">13,500 دج</span></p>
                         <p>تأمين شامل مجاني</p>
@@ -246,60 +279,63 @@
                 </div>
             </div>
         </section>
-        <!--offers end-->
-        <!--services start-->
+        <!-- Offers End -->
+        <!-- Services Start -->
         <section id="services">
             <div class="container">
                 <div class="heading">
                     <small>خدماتنا المميزة</small>
                     <div>
                         <h2>كل ما تحتاجه لرحلة مريحة وآمنة</h2>
-                        <img src="images/services-img.png" alt="services logo" />
+                        <img src="images/services-img.png" alt="services logo" loading="lazy" />
                     </div>
                 </div>
                 <div class="row">
                     <div class="col">
                         <div class="service right">
-                            <img src="images/service1.png" alt="service1" />
-                            <p>تأجير يومي و أسبوعي</p>
+                            <img src="images/service1.png" alt="service1" loading="lazy" />
+                            <p>تأجير يومي وأسبوعي</p>
                         </div>
                         <div class="service">
-                            <img src="images/service2.png" alt="service2" />
-                            <p>سيارات فاخرة و رياضية</p>
+                            <img src="images/service2.png" alt="service2" loading="lazy" />
+                            <p>سيارات فاخرة ورياضية</p>
                         </div>
                         <div class="service right">
-                            <img src="images/service3.png" alt="service3" />
+                            <img src="images/service3.png" alt="service3" loading="lazy" />
                             <p>سيارات عائلية مريحة</p>
                         </div>
-                        <div class="service ">
-                            <img src="images/service4.png" alt="service4" />
-                            <p>صيانة و فحص دوري</p>
+                        <div class="service">
+                            <img src="images/service4.png" alt="service4" loading="lazy" />
+                            <p>صيانة وفحص دوري</p>
                         </div>
                     </div>
-                    <img src="images/services-car.jpg" alt="services car" />
+                    <picture>
+                        <source srcset="images/services-car.jpg" type="image/webp">
+                        <img src="images/services-car.jpg" alt="services car" loading="lazy" />
+                    </picture>
                     <div class="col">
                         <div class="service">
-                            <img src="images/service5.png" alt="service5" />
+                            <img src="images/service5.png" alt="service5" loading="lazy" />
                             <p>خدمة التوصيل إلى باب المنزل</p>
                         </div>
                         <div class="service left">
-                            <img src="images/service6.png" alt="service6" />
+                            <img src="images/service6.png" alt="service6" loading="lazy" />
                             <p>تأمين شامل للرحلات</p>
                         </div>
                         <div class="service">
-                            <img src="images/service7.png" alt="service7" />
+                            <img src="images/service7.png" alt="service7" loading="lazy" />
                             <p>دعم على مدار 24/7</p>
                         </div>
                         <div class="service left">
-                            <img src="images/service8.png" alt="service8" />
+                            <img src="images/service8.png" alt="service8" loading="lazy" />
                             <p>دفع مرن (نقدي / بطاقة)</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!--services end-->
-        <!--testimonials start-->
+        <!-- Services End -->
+        <!-- Testimonials Start -->
         <section id="testimonials">
             <div class="container">
                 <div class="row">
@@ -308,7 +344,7 @@
                             <small>ماذا يقول عنا عملاؤنا</small>
                             <div>
                                 <h2>ثقة بنيناها مع عملائنا</h2>
-                                <img src="images/testimonials-img.png" alt="services logo" />
+                                <img src="images/testimonials-img.png" alt="testimonials logo" loading="lazy" />
                             </div>
                         </div>
                         <p>
@@ -316,21 +352,21 @@
                             ونسعى دائمًا لتوفير راحة وأمان خلال رحلاتهم.
                             آراء عملائنا هي سر نجاحنا واستمرارنا.
                         </p>
-                        <a href="#" class="btn"><i class="fa-solid fa-left-long"></i>  اقرأ المزيد</a>
+                        <a href="#" class="btn"><i class="fa-solid fa-left-long"></i> اقرأ المزيد</a>
                     </div>
                     <div class="col2">
                         <div class="client">
-                            <img src="images/client1.jpg" alt="client1" />
+                            <img src="images/client1.jpg" alt="client1" loading="lazy" />
                             <div class="client-details">
                                 <div class="name">
                                     <h4>أحمد بن يوسف</h4>
                                     <i class="fa-solid fa-quote-left"></i>
                                 </div>
-                                <p>سيارات نظيفة وخدمة ممتازة. كانت تجربة رائعة وسأكررها .</p>
+                                <p>سيارات نظيفة وخدمة ممتازة. كانت تجربة رائعة وسأكررها.</p>
                             </div>
                         </div>
                         <div class="client fav">
-                            <img src="images/client2.jpg" alt="client2" />
+                            <img src="images/client2.jpg" alt="client2" loading="lazy" />
                             <div class="client-details">
                                 <div class="name">
                                     <h4>ليلى مراد</h4>
@@ -340,7 +376,7 @@
                             </div>
                         </div>
                         <div class="client">
-                            <img src="images/client3.jpg" alt="client3" />
+                            <img src="images/client3.jpg" alt="client3" loading="lazy" />
                             <div class="client-details">
                                 <div class="name">
                                     <h4>سامي قادري</h4>
@@ -353,15 +389,15 @@
                 </div>
             </div>
         </section>
-        <!--testimonials end-->
-        <!--contact start-->
+        <!-- Testimonials End -->
+        <!-- Contact Start -->
         <section id="contact">
             <div class="container">
                 <div class="heading">
                     <small>تواصل معنا</small>
                     <div>
                         <h2>نحن هنا للإجابة عن استفساراتكم</h2>
-                        <img src="images/contact-img.png" alt="services logo" />
+                        <img src="images/contact-img.png" alt="contact logo" loading="lazy" />
                     </div>
                 </div>
                 <div class="row">
@@ -373,33 +409,33 @@
                         <form>
                             <div class="form-group">
                                 <div class="form-control">
-                                    <label>الاسم الأول</label>
-                                    <input placeholder="ادخل اسمك الأول" />
+                                    <label for="first-name">الاسم الأول</label>
+                                    <input id="first-name" placeholder="ادخل اسمك الأول" />
                                 </div>
                                 <div class="form-control">
-                                    <label>الاسم الأخير</label>
-                                    <input placeholder="ادخل اسمك الأخير" />
+                                    <label for="last-name">الاسم الأخير</label>
+                                    <input id="last-name" placeholder="ادخل اسمك الأخير" />
                                 </div>
                             </div>
                             <div class="form-group">
                                 <div class="form-control">
-                                    <label>البريد الاكتروني</label>
-                                    <input placeholder="ادخل برديك الاكتروني" />
+                                    <label for="email">البريد الإلكتروني</label>
+                                    <input id="email" placeholder="ادخل بريدك الإلكتروني" />
                                 </div>
                                 <div class="form-control">
-                                    <label>رقم الهاتف</label>
-                                    <input placeholder="ادخل  رقم هاتفك" />
+                                    <label for="phone">رقم الهاتف</label>
+                                    <input id="phone" placeholder="ادخل رقم هاتفك" />
                                 </div>
                             </div>
                             <div class="form-control">
-                                <label>الرسالة</label>
-                                <textarea placeholder="ادخل رسالتك" rows="6"></textarea>
+                                <label for="message">الرسالة</label>
+                                <textarea id="message" placeholder="ادخل رسالتك" rows="6"></textarea>
                             </div>
                             <a href="#" class="btn btn-primary">ارسل رسالة</a>
                         </form>
                     </div>
                     <div class="contact-infos">
-                        <h4>مرحبا,نحن دائما هنا لمساعدتك</h4>
+                        <h4>مرحبا، نحن دائمًا هنا لمساعدتك</h4>
                         <div class="icons">
                             <div class="icon">
                                 <i class="fa-solid fa-headset"></i>
@@ -411,20 +447,20 @@
                             <div class="icon">
                                 <i class="fa-solid fa-comment-sms"></i>
                                 <div class="icon-details">
-                                    <h5>ارسل sms </h5>
+                                    <h5>ارسل SMS</h5>
                                     <p>+213 21 123 456</p>
                                 </div>
                             </div>
                             <div class="icon">
                                 <i class="fa-solid fa-envelope-open-text"></i>
                                 <div class="icon-details">
-                                    <h5>البريد الإلكتروني </h5>
+                                    <h5>البريد الإلكتروني</h5>
                                     <p>info@company.com</p>
                                 </div>
                             </div>
                         </div>
                         <hr />
-                        <h6>تواصل  معنا عبر </h6>
+                        <h6>تواصل معنا عبر</h6>
                         <ul>
                             <li><i class="fa-brands fa-facebook-f"></i></li>
                             <li><i class="fa-brands fa-instagram"></i></li>
@@ -436,9 +472,10 @@
                 </div>
             </div>
         </section>
-        <!--contact end-->
+        <!-- Contact End -->
     </main>
-    <!--footer start-->
+
+    <!-- Footer Start -->
     <footer id="footer">
         <div class="container">
             <div class="row">
@@ -454,11 +491,11 @@
                     <p>+213 21 123 456</p>
                 </div>
                 <div class="col">
-                    <h4> بريد الاكتروني</h4>
+                    <h4>البريد الإلكتروني</h4>
                     <p>info@company.com</p>
                 </div>
                 <div class="col">
-                    <h4>تواصل  معنا عبر </h4>
+                    <h4>تواصل معنا عبر</h4>
                     <ul>
                         <li><i class="fa-brands fa-facebook-f"></i></li>
                         <li><i class="fa-brands fa-instagram"></i></li>
@@ -469,9 +506,11 @@
                 </div>
             </div>
             <hr />
-            <p>&copy; جميع الحقوق محفوظة| تم التطوير بواسطة خديجة مخاطرية</p>
+            <p>&copy; جميع الحقوق محفوظة | تم التطوير بواسطة خديجة مخاطرية</p>
         </div>
     </footer>
+    <!-- Footer End -->
+
     <script>
         const menuBtn = document.getElementById("menu-btn");
         const menu = document.getElementById("menu");
@@ -479,8 +518,53 @@
         menuBtn.addEventListener("click", () => {
             menu.classList.toggle("active");
             menuBtn.classList.toggle("open");
+            menuBtn.setAttribute("aria-expanded", menu.classList.contains("active"));
+        });
+
+        // Swipe support for offers section
+        const offersRow = document.querySelector('#offers .row');
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        offersRow.addEventListener('mousedown', (e) => {
+            isDown = true;
+            startX = e.pageX - offersRow.offsetLeft;
+            scrollLeft = offersRow.scrollLeft;
+        });
+
+        offersRow.addEventListener('mouseleave', () => {
+            isDown = false;
+        });
+
+        offersRow.addEventListener('mouseup', () => {
+            isDown = false;
+        });
+
+        offersRow.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - offersRow.offsetLeft;
+            const walk = (x - startX) * 2;
+            offersRow.scrollLeft = scrollLeft - walk;
+        });
+
+        offersRow.addEventListener('touchstart', (e) => {
+            isDown = true;
+            startX = e.touches[0].pageX - offersRow.offsetLeft;
+            scrollLeft = offersRow.scrollLeft;
+        });
+
+        offersRow.addEventListener('touchend', () => {
+            isDown = false;
+        });
+
+        offersRow.addEventListener('touchmove', (e) => {
+            if (!isDown) return;
+            const x = e.touches[0].pageX - offersRow.offsetLeft;
+            const walk = (x - startX) * 2;
+            offersRow.scrollLeft = scrollLeft - walk;
         });
     </script>
-
 </body>
 </html>
